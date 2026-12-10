@@ -1,0 +1,1 @@
+{"name":"quota-shield-pharos","version":"1.0.0","private":true,"type":"module","engines":{"node":">=18"},"scripts":{"test":"node test/guard.test.mjs","preflight":"node src/guard.mjs preflight","inspect":"node src/guard.mjs inspect"}}
