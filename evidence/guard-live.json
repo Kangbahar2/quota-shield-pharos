@@ -1,0 +1,54 @@
+{"bRun1":
+{
+  "sender": "0xf4DC15c05FeFa96108e105076bC8c14e0F5118a0",
+  "input": "1",
+  "allow": true,
+  "blocks": [],
+  "nonce": "2",
+  "balancePros": "0.019979",
+  "remainingQuotaPros": "0.00946523",
+  "estimateGas": "29022",
+  "suggestedGasLimit": "34827",
+  "reservePros": "0.00034827",
+  "sponsorDecision": "Approved",
+  "simulation": "ok",
+  "sponsorPoolLockedPros": "409.99739684"
+}
+,"aRun0":
+{
+  "sender": "0x5655F09fBF5e2cFf2b3E25213f1B22C5F8E26812",
+  "input": "0",
+  "allow": false,
+  "blocks": [
+    "TARGET_WOULD_REVERT: simulation failed; approving this would burn quota on an application revert"
+  ],
+  "nonce": "4",
+  "balancePros": "0.01992165",
+  "remainingQuotaPros": "0.0185",
+  "estimateGas": null,
+  "suggestedGasLimit": "150000",
+  "reservePros": "0.0015",
+  "sponsorDecision": "Approved",
+  "simulation": "eth_call: execution reverted: ",
+  "sponsorPoolLockedPros": "409.99739684"
+}
+,"cRun1":
+{
+  "sender": "0x64D0909cF72051c2aDbA4C632343EA73890555e8",
+  "input": "1",
+  "allow": false,
+  "blocks": [
+    "NO_QUOTA: sender has no ChallengeSponsor budget (decline would be included on-chain)",
+    "SPONSOR_WOULD_DECLINE: checkPayment=InsufficientBudget"
+  ],
+  "nonce": "2",
+  "balancePros": "0.01994988",
+  "remainingQuotaPros": "0.0",
+  "estimateGas": "29022",
+  "suggestedGasLimit": "34827",
+  "reservePros": "0.00034827",
+  "sponsorDecision": "InsufficientBudget",
+  "simulation": "ok",
+  "sponsorPoolLockedPros": "409.99739684"
+}
+}
